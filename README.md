@@ -229,16 +229,27 @@ Les réponses distinguent les sources :
 
 ## Widget « Nouvelles pages du wiki XD »
 
-`widget/index.html` : page autonome qui affiche les pages créées ces 30 derniers jours sur wikixd.fabmob.io (API MediaWiki, avec repli sur le flux Atom).
+Affiche les pages créées ces 30 derniers jours sur wikixd.fabmob.io.
 
-Adresse (GitHub Pages) : https://gabrielplassat.github.io/wikixd/widget/
+- `scripts/fetch_new_pages.py` interroge l'API du wiki (User-Agent `XD-Chatbot`, autorisé par l'hébergeur) et écrit `widget/data.json`.
+- `.github/workflows/wiki-widget.yml` lance ce script toutes les heures (et à la demande : onglet Actions → « Run workflow »).
+- `widget/index.html` affiche `data.json` ; `widget/embed.js` permet de l'intégrer sur n'importe quel site avec une hauteur automatique.
 
-⚠️ Le widget ne fonctionne que si le wiki autorise la lecture de son API depuis d'autres sites (CORS) et ne bloque pas ces requêtes par sa protection anti-robots.
+Adresse : https://gabrielplassat.github.io/wikixd/widget/
 
-Intégration dans une page web :
+### Intégrer sur un site
 
 ```html
-<iframe src="https://gabrielplassat.github.io/wikixd/widget/"
-        title="Nouvelles pages du wiki XD"
-        width="100%" height="600" style="border:0" loading="lazy"></iframe>
+<div data-wikixd-widget data-max="10"></div>
+<script src="https://gabrielplassat.github.io/wikixd/widget/embed.js" async></script>
+```
+
+Options : `data-max` (nombre de pages), `data-compact="1"` (une ligne par page), `data-titre="0"` (sans titre), `data-theme="light|dark|auto"`, `data-transparent="1"`.
+
+Si le site n'accepte pas les scripts, une iframe simple fonctionne aussi :
+
+```html
+<iframe src="https://gabrielplassat.github.io/wikixd/widget/?max=10"
+        title="Nouvelles pages du wiki XD" width="100%" height="480"
+        style="border:0" loading="lazy"></iframe>
 ```

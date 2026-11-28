@@ -7,186 +7,129 @@
 <style>
   :root{
     --bg:#ffffff; --fg:#1f2937; --muted:#6b7280; --line:#e5e7eb;
-    --accent:#0f766e; --accent-soft:#ccfbf1; --plus:#15803d; --minus:#b91c1c;
-    --new:#7c3aed; --new-soft:#ede9fe;
+    --accent:#0f766e; --accent-soft:#f0fdfa;
+  }
+  html[data-theme=dark]{
+    --bg:#111827; --fg:#e5e7eb; --muted:#9ca3af; --line:#374151;
+    --accent:#2dd4bf; --accent-soft:#134e4a;
   }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#111827; --fg:#e5e7eb; --muted:#9ca3af; --line:#374151;
-      --accent:#2dd4bf; --accent-soft:#134e4a; --plus:#4ade80; --minus:#f87171;
-      --new:#c4b5fd; --new-soft:#3b0764; }
+    html[data-theme=auto]{
+      --bg:#111827; --fg:#e5e7eb; --muted:#9ca3af; --line:#374151;
+      --accent:#2dd4bf; --accent-soft:#134e4a;
+    }
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);
-    font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  .w{max-width:640px;margin:0 auto;padding:14px 16px}
-  header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-  h1{font-size:16px;margin:0;flex:1}
+  html,body{margin:0;background:var(--bg);color:var(--fg)}
+  body{font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  html[data-transparent] , html[data-transparent] body{background:transparent}
+  .w{padding:12px 14px}
+  header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+  h1{font-size:16px;margin:0;flex:1 1 auto}
   h1 a{color:inherit;text-decoration:none}
-  .count{font-size:12px;color:var(--muted);font-weight:normal}
-  input[type=search]{flex:1 1 160px;padding:6px 9px;border:1px solid var(--line);
-    border-radius:6px;background:transparent;color:inherit;font:inherit}
-  button{padding:6px 10px;border:1px solid var(--line);border-radius:6px;
-    background:transparent;color:inherit;cursor:pointer;font:inherit}
-  button:hover{border-color:var(--accent);color:var(--accent)}
-  .day{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;
-    color:var(--muted);margin:14px 0 4px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+  h1 a:hover{color:var(--accent)}
+  .count{font-size:12px;color:var(--muted);font-weight:normal;white-space:nowrap}
+  input[type=search]{flex:1 1 150px;max-width:240px;padding:5px 9px;border:1px solid var(--line);
+    border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:13px}
   ul{list-style:none;margin:0;padding:0}
-  li{padding:7px 0;border-bottom:1px dashed var(--line)}
+  li{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
   li:last-child{border-bottom:none}
-  .top{display:flex;align-items:baseline;gap:8px}
-  .title{font-weight:600;color:var(--accent);text-decoration:none;flex:1;min-width:0;
-    overflow-wrap:anywhere}
+  .date{flex:0 0 auto;width:52px;font-size:12px;color:var(--muted);text-align:right;
+    font-variant-numeric:tabular-nums}
+  .body{flex:1;min-width:0}
+  .title{font-weight:600;color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
   .title:hover{text-decoration:underline}
-  .time{font-size:12px;color:var(--muted);white-space:nowrap}
-  .meta{font-size:12px;color:var(--muted);margin-top:2px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-  .badge{font-size:11px;padding:0 6px;border-radius:9px;background:var(--new-soft);color:var(--new);font-weight:600}
-  .plus{color:var(--plus);font-weight:600}.minus{color:var(--minus);font-weight:600}
-  .cmt{font-style:italic;overflow-wrap:anywhere}
-  .diff{font-size:12px}
-  .diff a{color:var(--muted)}
-  .state{padding:20px 0;color:var(--muted);text-align:center}
-  .err{color:var(--minus)}
-  footer{margin-top:12px;font-size:11px;color:var(--muted);text-align:right}
+  .meta{font-size:12px;color:var(--muted);margin-top:1px}
+  .cmt{font-style:italic}
+  .state{padding:18px 0;color:var(--muted);text-align:center}
+  footer{margin-top:8px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  footer a{color:inherit}
+  html[data-compact] .meta, html[data-compact] input[type=search]{display:none}
+  html[data-compact] li{padding:5px 0}
 </style>
 </head>
 <body>
 <div class="w">
-  <header>
-    <h1><a href="https://wikixd.fabmob.io/wiki/Spécial:Nouvelles_pages" target="_blank" rel="noopener">
+  <header id="head">
+    <h1><a href="https://wikixd.fabmob.io/wiki/Sp%C3%A9cial:Nouvelles_pages" target="_blank" rel="noopener">
       Nouvelles pages du wiki XD</a> <span class="count" id="count"></span></h1>
-    <input type="search" id="q" placeholder="Filtrer (page, auteur…)">
-    <button id="refresh" title="Actualiser">↻</button>
+    <input type="search" id="q" placeholder="Filtrer…" aria-label="Filtrer les pages">
   </header>
-  <div id="list"><div class="state">Chargement…</div></div>
-  <footer id="foot"></footer>
+  <ul id="list"><li class="state">Chargement…</li></ul>
+  <footer>
+    <span id="foot"></span>
+    <a href="https://wikixd.fabmob.io" target="_blank" rel="noopener">wikixd.fabmob.io</a>
+  </footer>
 </div>
 
 <script>
-/* ===== Réglages ===== */
-const WIKI  = "https://wikixd.fabmob.io";
-const DAYS  = 30;    // période couverte (jours)
-const LIMIT = 50;    // nombre max de modifications
-const REFRESH_MIN = 10; // actualisation automatique (minutes), 0 = désactivé
+/* Options possibles dans l'adresse (ex. ?max=10&compact=1) :
+   max=N          nombre de pages affichées (défaut : toutes, jusqu'à 50)
+   compact=1      une ligne par page (sans auteur ni filtre)
+   titre=0        masque le titre du widget
+   theme=light|dark|auto   (défaut : light)
+   transparent=1  fond transparent                                         */
+const P = new URLSearchParams(location.search);
+const MAX = parseInt(P.get("max")) || 50;
+const root = document.documentElement;
+root.dataset.theme = P.get("theme") || "light";
+if(P.get("compact")==="1") root.dataset.compact = "";
+if(P.get("transparent")==="1") root.dataset.transparent = "";
+if(P.get("titre")==="0") document.querySelector("h1").style.display = "none";
 
-const API = WIKI + "/api.php";
-const FEED = `${API}?hidebots=1&translations=filter&urlversion=2&days=${DAYS}&limit=${LIMIT}&action=feedrecentchanges&feedformat=atom`;
+let items = [], days = 30;
 
-let items = [];
-
-/* --- Source 1 : API JSON MediaWiki (autorise le navigateur via origin=*) --- */
-async function fromJsonApi(){
-  const since = new Date(Date.now() - DAYS*864e5).toISOString();
-  const p = new URLSearchParams({
-    action:"query", list:"recentchanges", format:"json", formatversion:"2", origin:"*",
-    rcprop:"title|timestamp|user|comment|sizes|ids|flags", rcshow:"!bot",
-    rctype:"new", rclimit:String(LIMIT), rcend:since
-  });
-  const r = await fetch(`${API}?${p}`);
-  if(!r.ok) throw new Error("HTTP "+r.status);
-  const d = await r.json();
-  if(!d.query) throw new Error("réponse inattendue");
-  return d.query.recentchanges.map(c => ({
-    title: c.title,
-    url: `${WIKI}/index.php?title=${encodeURIComponent(c.title)}`,
-    diff: c.type==="new" ? null : `${WIKI}/index.php?title=${encodeURIComponent(c.title)}&diff=${c.revid}&oldid=${c.old_revid}`,
-    date: new Date(c.timestamp),
-    user: c.user || "",
-    comment: c.comment || "",
-    delta: (c.newlen ?? 0) - (c.oldlen ?? 0),
-    isNew: c.type==="new"
-  }));
-}
-
-/* --- Source 2 : le flux Atom (direct, puis via un relais si le wiki bloque) --- */
-function parseAtom(xml){
-  const doc = new DOMParser().parseFromString(xml, "application/xml");
-  const entries = [...doc.getElementsByTagName("entry")];
-  if(!entries.length && doc.getElementsByTagName("parsererror").length) throw new Error("flux illisible");
-  return entries.map(e => {
-    const get = t => (e.getElementsByTagName(t)[0]?.textContent || "").trim();
-    const link = e.getElementsByTagName("link")[0]?.getAttribute("href") || "";
-    const summaryHtml = get("summary");
-    // Le résumé MediaWiki contient le commentaire dans un <p> en tête
-    const tmp = document.createElement("div"); tmp.innerHTML = summaryHtml;
-    const comment = (tmp.querySelector("p")?.textContent || "").trim();
-    const title = get("title");
-    return {
-      title, url: `${WIKI}/index.php?title=${encodeURIComponent(title)}`,
-      diff: /diff=/.test(link) ? link : null,
-      date: new Date(get("updated")), user: get("name"),
-      comment, delta: null, isNew: !/diff=/.test(link)
-    };
-  });
-}
-async function fromAtom(){
-  const r = await fetch(FEED + "&origin=*");
-  if(!r.ok) throw new Error("HTTP "+r.status);
-  return parseAtom(await r.text()).filter(i => i.isNew);
-}
-
-/* --- Affichage --- */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const dayFmt  = new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long"});
-const timeFmt = new Intl.DateTimeFormat("fr-FR",{hour:"2-digit",minute:"2-digit"});
-function dayLabel(d){
+const short = new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"short"});
+const full  = new Intl.DateTimeFormat("fr-FR",{dateStyle:"long",timeStyle:"short"});
+function rel(d){
   const t = new Date(); t.setHours(0,0,0,0);
   const x = new Date(d); x.setHours(0,0,0,0);
-  const diff = Math.round((t - x)/864e5);
-  return diff===0 ? "Aujourd'hui" : diff===1 ? "Hier" : dayFmt.format(d);
+  const n = Math.round((t-x)/864e5);
+  return n===0 ? "auj." : n===1 ? "hier" : short.format(d);
 }
 
 function render(){
   const q = document.getElementById("q").value.trim().toLowerCase();
+  const shown = items.filter(i => !q || (i.title+" "+i.user+" "+i.comment).toLowerCase().includes(q)).slice(0, MAX);
+  document.getElementById("count").textContent = `· ${items.length} en ${days} jours`;
   const list = document.getElementById("list");
-  const shown = items.filter(i => !q || (i.title+" "+i.user+" "+i.comment).toLowerCase().includes(q));
-  document.getElementById("count").textContent = `· ${shown.length} sur ${DAYS} jours`;
-  if(!shown.length){ list.innerHTML = `<div class="state">Aucune nouvelle page${q?" pour ce filtre":""}.</div>`; return; }
-
-  let html = "", cur = "";
-  for(const i of shown){
-    const lbl = dayLabel(i.date);
-    if(lbl !== cur){ if(cur) html += "</ul>"; html += `<div class="day">${esc(lbl)}</div><ul>`; cur = lbl; }
-    const delta = i.delta==null ? "" :
-      `<span>${i.delta.toLocaleString("fr-FR")} caractères</span>`;
-    html += `<li>
-      <div class="top">
-        <a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-        <span class="time">${timeFmt.format(i.date)}</span>
-      </div>
-      <div class="meta">
-        
-        ${i.user ? `<span>par ${esc(i.user)}</span>` : ""}
-        ${delta}
-        ${i.diff ? `<span class="diff"><a href="${esc(i.diff)}" target="_blank" rel="noopener">voir le diff</a></span>` : ""}
-      </div>
-      ${i.comment ? `<div class="meta cmt">${esc(i.comment)}</div>` : ""}
-    </li>`;
-  }
-  list.innerHTML = html + "</ul>";
+  if(!shown.length){ list.innerHTML = `<li class="state">Aucune nouvelle page${q?" pour ce filtre":""}.</li>`; return resize(); }
+  list.innerHTML = shown.map(i => `<li>
+    <span class="date" title="${esc(full.format(i.date))}">${rel(i.date)}</span>
+    <div class="body">
+      <a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="meta">${i.user ? "par "+esc(i.user) : ""}${i.comment ? ` · <span class="cmt">${esc(i.comment)}</span>` : ""}</div>
+    </div></li>`).join("");
+  resize();
 }
 
+/* Signale sa hauteur à la page qui l'intègre (utilisé par embed.js) */
+function resize(){
+  try{ parent.postMessage({wikixdWidgetHeight: document.documentElement.scrollHeight}, "*"); }catch(e){}
+}
+window.addEventListener("resize", resize);
+
 async function load(){
-  const list = document.getElementById("list");
-  if(!items.length) list.innerHTML = '<div class="state">Chargement…</div>';
-  const sources = [fromJsonApi, fromAtom];
-  const errors = [];
-  for(const src of sources){
-    try{
-      items = (await src()).sort((a,b)=>b.date-a.date);
-      render();
-      document.getElementById("foot").textContent = "Mis à jour à " + timeFmt.format(new Date());
-      return;
-    }catch(e){ errors.push(src.name+" : "+e.message); }
+  try{
+    const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    days = d.days || 30;
+    items = d.items.map(i => ({...i, date:new Date(i.date)})).sort((a,b) => b.date - a.date);
+    const g = new Date(d.generatedAt);
+    document.getElementById("foot").textContent = "Relevé le " + full.format(g);
+    render();
+  }catch(e){
+    document.getElementById("list").innerHTML =
+      `<li class="state">Liste momentanément indisponible. <a href="https://wikixd.fabmob.io/wiki/Sp%C3%A9cial:Nouvelles_pages" target="_blank" rel="noopener">Voir sur le wiki</a></li>`;
+    resize();
   }
-  list.innerHTML = `<div class="state err">Impossible de charger les nouvelles pages.<br>
-    <a href="${esc(FEED)}" target="_blank" rel="noopener">Ouvrir le flux directement</a></div>`;
-  console.warn(errors);
 }
 
 document.getElementById("q").addEventListener("input", render);
-document.getElementById("refresh").addEventListener("click", load);
 load();
-if(REFRESH_MIN>0) setInterval(load, REFRESH_MIN*60e3);
+setInterval(load, 15*60e3);
 </script>
 </body>
 </html>
