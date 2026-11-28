@@ -64,13 +64,13 @@
 
 <script>
 /* Options possibles dans l'adresse (ex. ?max=10&compact=1) :
-   max=N          nombre de pages affichées (défaut : toutes, jusqu'à 50)
+   max=N          nombre de pages affichées (défaut : 5)
    compact=1      une ligne par page (sans auteur ni filtre)
    titre=0        masque le titre du widget
    theme=light|dark|auto   (défaut : light)
    transparent=1  fond transparent                                         */
 const P = new URLSearchParams(location.search);
-const MAX = parseInt(P.get("max")) || 50;
+const MAX = parseInt(P.get("max")) || 5;
 const root = document.documentElement;
 root.dataset.theme = P.get("theme") || "light";
 if(P.get("compact")==="1") root.dataset.compact = "";

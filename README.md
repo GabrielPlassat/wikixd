@@ -240,16 +240,16 @@ Adresse : https://gabrielplassat.github.io/wikixd/widget/
 ### Intégrer sur un site
 
 ```html
-<div data-wikixd-widget data-max="10"></div>
+<div data-wikixd-widget data-max="5"></div>
 <script src="https://gabrielplassat.github.io/wikixd/widget/embed.js" async></script>
 ```
 
-Options : `data-max` (nombre de pages), `data-compact="1"` (une ligne par page), `data-titre="0"` (sans titre), `data-theme="light|dark|auto"`, `data-transparent="1"`.
+Options : `data-max` (nombre de pages, 5 par défaut), `data-compact="1"` (une ligne par page), `data-titre="0"` (sans titre), `data-theme="light|dark|auto"`, `data-transparent="1"`.
 
 Si le site n'accepte pas les scripts, une iframe simple fonctionne aussi :
 
 ```html
-<iframe src="https://gabrielplassat.github.io/wikixd/widget/?max=10"
-        title="Nouvelles pages du wiki XD" width="100%" height="480"
+<iframe src="https://gabrielplassat.github.io/wikixd/widget/?max=5"
+        title="Nouvelles pages du wiki XD" width="100%" height="340"
         style="border:0" loading="lazy"></iframe>
 ```
