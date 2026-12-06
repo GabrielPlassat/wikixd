@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:25:43Z",
+ "generatedAt": "2026-12-06T12:09:50Z",
  "days": 30,
  "items": [
   {
@@ -241,14 +241,6 @@
    "user": "Gabriel Plassat",
    "comment": "Page créée avec « {{Acteur |Lang=Français |shortDescription=Société de conseil en mobilité et petits véhicules électriques |description=Climact a conçu et porté un projet d'expérimentations de véhicules L7. |Theme=Véhicules intermédiaires,eXtrême Défi |villes d'implantation=clichy |region=Île-de-France |Coordonnées géo=48.90482, 2.3075 |type=Conseil, Entreprise |members=jérôme Lhote |challenge=L'extrême défi ADEME |Richesse=Conseil Expertise |communauté=Commu... »",
    "size": 536
-  },
-  {
-   "title": "BikUp",
-   "url": "https://wikixd.fabmob.io/index.php?title=BikUp",
-   "date": "2026-11-06T11:51:01Z",
-   "user": "Hugo DURBECQ",
-   "comment": "Création de la fiche acteur BikUp (plateforme de location de vélos entre particuliers et professionnels)",
-   "size": 1762
   }
  ]
 }
