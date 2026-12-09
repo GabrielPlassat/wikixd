@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T01:56:19Z",
+ "generatedAt": "2026-12-09T15:02:00Z",
  "days": 30,
  "items": [
   {
@@ -225,22 +225,6 @@
    "user": "Gabriel Plassat",
    "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Projet d'expérimentation de vélis dans un territoire rural de montagne |description=<div><div>  Le Beaujolais Vert est un territoire rural de moyenne montagne où la voiture individuelle constitue le principal moyen de déplacement. Cette dépendance expose les habitants aux variations du prix du carburant et peut les placer en situation de précarité liée à la mobilité. Les ménages les plus fragiles peuvent ains... »",
    "size": 15748
-  },
-  {
-   "title": "Expérimentation L7 Pays de l'Aigle",
-   "url": "https://wikixd.fabmob.io/index.php?title=Exp%C3%A9rimentation_L7_Pays_de_l%27Aigle",
-   "date": "2026-11-09T13:37:08Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=test }} »",
-   "size": 51
-  },
-  {
-   "title": "Climact",
-   "url": "https://wikixd.fabmob.io/index.php?title=Climact",
-   "date": "2026-11-09T13:25:09Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{Acteur |Lang=Français |shortDescription=Société de conseil en mobilité et petits véhicules électriques |description=Climact a conçu et porté un projet d'expérimentations de véhicules L7. |Theme=Véhicules intermédiaires,eXtrême Défi |villes d'implantation=clichy |region=Île-de-France |Coordonnées géo=48.90482, 2.3075 |type=Conseil, Entreprise |members=jérôme Lhote |challenge=L'extrême défi ADEME |Richesse=Conseil Expertise |communauté=Commu... »",
-   "size": 536
   }
  ]
 }
