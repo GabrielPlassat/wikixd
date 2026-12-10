@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:02:00Z",
+ "generatedAt": "2026-12-10T05:47:49Z",
  "days": 30,
  "items": [
   {
@@ -193,38 +193,6 @@
    "user": "Gabriel Plassat",
    "comment": "Page créée avec « {{#ask:[[Catégorie:Vehicule]][[Communauté::Communauté de l'extrême défi]]  |?fabricant = Fabricant  |?categveh = Type  |?categvehl = Catégorie  |?cas usage = Cas d'usages  |?autono = Autonomie (km)  |?power = Puiss (W)  |?Date = Dates dispo  |sort=Modification date  |order=descending  |default=aucun :-( à vous de jouer !  |limit=400  |format=table  |class=datatable }} »",
    "size": 377
-  },
-  {
-   "title": "GeoJson:HdfXD",
-   "url": "https://wikixd.fabmob.io/index.php?title=GeoJson%3AHdfXD",
-   "date": "2026-11-09T16:20:17Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec «  {     \"type\": \"FeatureCollection\",     \"features\": [         {             \"type\": \"Feature\",             \"geometry\": {                 \"type\": \"MultiPolygon\",                 \"coordinates\": [                     [                         [                             [                                 -0.075195,                                 43.307155                             ],                             [                                 -0.062955,... »",
-   "size": 28527
-  },
-  {
-   "title": "GT Région Hauts-de-France",
-   "url": "https://wikixd.fabmob.io/index.php?title=GT_R%C3%A9gion_Hauts-de-France",
-   "date": "2026-11-09T15:40:28Z",
-   "user": "Marion Riedel",
-   "comment": "Page créée avec « {{Communauté |Titre=GT Région Hauts-de-France |Lang=Français |description=La Région Hauts-de-France est active sur l'eXtrême Défi à plusieurs niveaux :    * plusieurs structures souhaitent expérimenter des véhicules intermédiaires  * plusieurs entreprises travaillent sur des projets ou la production de véhicules intermédiaires.   * plusieurs établissements de formation s'intéressent aux véhicules intermédiaires  * le conseil régional peut apporte... »",
-   "size": 577
-  },
-  {
-   "title": "Transporterie",
-   "url": "https://wikixd.fabmob.io/index.php?title=Transporterie",
-   "date": "2026-11-09T15:31:28Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{Acteur |Lang=Français |shortDescription=Réduire la dépendance au « tout-voiture » à la campagne |description='''La Transporterie''' est une <mark>association loi 1901 créée en août 2023, basée à Amplepuis (Rhône) et intervenant sur le territoire du Beaujolais Vert.</mark> |Theme=Véhicules intermédiaires,eXtrême Défi |url=https://latransporterie.fr/ |region=Auvergne-Rhône-Alpes |Coordonnées géo=45.96937, 4.3351 |type=Association |challenge=L'e... »",
-   "size": 620
-  },
-  {
-   "title": "Le vélis des Sapins",
-   "url": "https://wikixd.fabmob.io/index.php?title=Le_v%C3%A9lis_des_Sapins",
-   "date": "2026-11-09T15:27:20Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Projet d'expérimentation de vélis dans un territoire rural de montagne |description=<div><div>  Le Beaujolais Vert est un territoire rural de moyenne montagne où la voiture individuelle constitue le principal moyen de déplacement. Cette dépendance expose les habitants aux variations du prix du carburant et peut les placer en situation de précarité liée à la mobilité. Les ménages les plus fragiles peuvent ains... »",
-   "size": 15748
   }
  ]
 }
