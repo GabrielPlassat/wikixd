@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-12-12T22:26:11Z",
+ "generatedAt": "2026-12-13T10:03:13Z",
  "days": 30,
  "items": [
+  {
+   "title": "NTX",
+   "url": "https://wikixd.fabmob.io/index.php?title=NTX",
+   "date": "2026-12-13T09:29:15Z",
+   "user": "Privann KOUAM",
+   "comment": "Création de la fiche véhicule NTX, plateforme de véhicules électriques intermédiaires développée par JETT Technologies.",
+   "size": 3063
+  },
+  {
+   "title": "JETT Technologies",
+   "url": "https://wikixd.fabmob.io/index.php?title=JETT_Technologies",
+   "date": "2026-12-13T09:06:45Z",
+   "user": "Privann KOUAM",
+   "comment": "Page créée avec « {{Acteur |Lang=Français |Main_Picture=cropped-JETT_logo_Green-Round.png |shortDescription=Entreprise deeptech développant une nouvelle génération de véhicules électriques intermédiaires, connectés, compacts, réparables et conçus pour une exploitation sur plusieurs cycles de vie. |description=JETT Technologies est une entreprise technologique française basée à Lille, qui développe une nouvelle génération de véhicules électriques intermédiaires e... »",
+   "size": 5233
+  },
   {
    "title": "Arturo Gaury - Acero Design",
    "url": "https://wikixd.fabmob.io/index.php?title=Arturo_Gaury_-_Acero_Design",
@@ -169,30 +185,6 @@
    "user": "Gabriel Plassat",
    "comment": "Page créée avec « {{event |Main_Picture= |Lang=Français |LangLink= |name=Réinventer la route avec les véhicules intermédiaires |type=Salon |description= == Objectifs == * Découvrir le Véli, un véhicule intermédiaire innovant imaginé pour répondre aux défis des mobilités de demain. * Illustrer les solutions développées dans le cadre de projets de recherche menés par les étudiants de l’ESTACA et de l’École nationale des ponts et chaussées, au sein de l’eXtrê... »",
    "size": 1813
-  },
-  {
-   "title": "Tous les Utilisateurs",
-   "url": "https://wikixd.fabmob.io/index.php?title=Tous_les_Utilisateurs",
-   "date": "2026-11-13T09:46:45Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{#ask:[[Catégorie:Utilisateur]][[Communauté::Communauté de l'extrême défi]]  |limit=5000  |searchlabel=  |format=table  |class=wikitable sortable }} »",
-   "size": 154
-  },
-  {
-   "title": "Tous les Acteurs",
-   "url": "https://wikixd.fabmob.io/index.php?title=Tous_les_Acteurs",
-   "date": "2026-11-13T09:33:40Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{#ask:[[Catégorie:Acteur]][[Communauté::Communauté de l'extrême défi]]  |limit=5000  |searchlabel=  |format=table  |class=wikitable sortable }} »",
-   "size": 149
-  },
-  {
-   "title": "Tous les vélis",
-   "url": "https://wikixd.fabmob.io/index.php?title=Tous_les_v%C3%A9lis",
-   "date": "2026-11-13T09:21:41Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{#ask:[[Catégorie:Vehicule]][[Communauté::Communauté de l'extrême défi]]  |?fabricant = Fabricant  |?categveh = Type  |?categvehl = Catégorie  |?cas usage = Cas d'usages  |?autono = Autonomie (km)  |?power = Puiss (W)  |?Date = Dates dispo  |sort=Modification date  |order=descending  |default=aucun :-( à vous de jouer !  |limit=400  |format=table  |class=datatable }} »",
-   "size": 377
   }
  ]
 }
