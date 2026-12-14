@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:03:13Z",
+ "generatedAt": "2026-12-14T01:59:48Z",
  "days": 30,
  "items": [
   {
@@ -153,38 +153,6 @@
    "user": "Gabriel Plassat",
    "comment": "Page créée avec « {{event |Main_Picture= |Lang=Français |LangLink= |name=Salon International de l'Agriculture |type=Salon |description= == Description == Le Salon International de l'Agriculture est l'événement agricole mondial qui se tiendra du 27 février au 7 mars 2027. Cet événement rassemble tous les acteurs du monde agricole et agroalimentaire pour présenter les différentes facettes du secteur, ses métiers, ses évolutions et ses perspectives.  == Programme == * Renco... »",
    "size": 2186
-  },
-  {
-   "title": "8e Journée Francilienne Urbanisme et Santé - Atelier 5 I Mobilités favorables à la santé en milieu rural",
-   "url": "https://wikixd.fabmob.io/index.php?title=8e_Journ%C3%A9e_Francilienne_Urbanisme_et_Sant%C3%A9_-_Atelier_5_I_Mobilit%C3%A9s_favorables_%C3%A0_la_sant%C3%A9_en_milieu_rural",
-   "date": "2026-11-13T14:40:37Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{event |Main_Picture= |Lang=Français |LangLink= |name=8e Journée Francilienne Urbanisme et Santé - Atelier 5 I Mobilités favorables à la santé en milieu rural |type=Conférence |description= == Objectifs == * Explorer les initiatives, les retours d'expérience et les pistes d'action pour faire de l'Urbanisme Favorable à la Santé (UFS) un levier de santé et de qualité de vie dans les territoires ruraux. * Adapter les principes de l'UFS aux spécificité... »",
-   "size": 2643
-  },
-  {
-   "title": "UNAI - Union Nationale des Associations Intermédiaires",
-   "url": "https://wikixd.fabmob.io/index.php?title=UNAI_-_Union_Nationale_des_Associations_Interm%C3%A9diaires",
-   "date": "2026-11-13T14:28:11Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{acteur |Main_Picture= |Lang=Français |LangLink= |shortDescription=L'UNAI représente et accompagne les 630 Associations Intermédiaires (AI) en France, facilitant l'insertion professionnelle des personnes éloignées de l'emploi. |description= == Présentation == L'UNAI - Union Nationale des Associations Intermédiaires - est une organisation qui fédère, représente et accompagne les Associations Intermédiaires (AI) en France. Les AI jouent un rôle crucial... »",
-   "size": 2516
-  },
-  {
-   "title": "Projet UNAI",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_UNAI",
-   "date": "2026-11-13T13:28:02Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français }} »",
-   "size": 28
-  },
-  {
-   "title": "Des Vélis à la cité des sciences",
-   "url": "https://wikixd.fabmob.io/index.php?title=Des_V%C3%A9lis_%C3%A0_la_cit%C3%A9_des_sciences",
-   "date": "2026-11-13T11:07:54Z",
-   "user": "Gabriel Plassat",
-   "comment": "Page créée avec « {{event |Main_Picture= |Lang=Français |LangLink= |name=Réinventer la route avec les véhicules intermédiaires |type=Salon |description= == Objectifs == * Découvrir le Véli, un véhicule intermédiaire innovant imaginé pour répondre aux défis des mobilités de demain. * Illustrer les solutions développées dans le cadre de projets de recherche menés par les étudiants de l’ESTACA et de l’École nationale des ponts et chaussées, au sein de l’eXtrê... »",
-   "size": 1813
   }
  ]
 }
