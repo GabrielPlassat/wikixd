@@ -1,7 +1,15 @@
 {
- "generatedAt": "2026-12-19T14:17:36Z",
+ "generatedAt": "2026-12-19T19:09:14Z",
  "days": 30,
  "items": [
+  {
+   "title": "Test bot jardinier",
+   "url": "https://wikixd.fabmob.io/index.php?title=Test_bot_jardinier",
+   "date": "2026-12-19T17:07:22Z",
+   "user": "Gabtest",
+   "comment": "Page créée avec « à compléter »",
+   "size": 13
+  },
   {
    "title": "NTX",
    "url": "https://wikixd.fabmob.io/index.php?title=NTX",
@@ -137,14 +145,6 @@
    "user": "Johana Casallas",
    "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Projet Solimob de déploiement de vélis pour l'insertion professionnelle dans le Hainaut-Cambrésis. |Main_Picture= |description=<div><div>  == Contexte == Le projet Solimob est porté par l’association Phare et se déroule dans le territoire du Hainaut-Cambrésis, avec deux antennes situées à Cambrai et Valenciennes. Ce territoire présente des indicateurs de pauvreté alarmants, et malgré une offre de transport... »",
    "size": 6021
-  },
-  {
-   "title": "Dessinateur(trice) projeteur CAO",
-   "url": "https://wikixd.fabmob.io/index.php?title=Dessinateur%28trice%29_projeteur_CAO",
-   "date": "2026-11-19T14:48:52Z",
-   "user": "Carmenblanchard",
-   "comment": "Page créée avec « {{Emploistage |shortDescription=Pour renforcer notre bureau d'études aux côtés de notre ingénieur conception, nous recherchons notre futur(e) Dessinateur-Projeteur CAO : un professionnel de la modélisation industrielle, pragmatique, méthodique et rigoureux. |description=DESSINATEUR(TRICE)-PROJETEUR CAO MÉCANIQUE et PLASTURGIE (H/F) Localisation : Périgny / La Rochelle (17) Contrat : CDI – 35h Rémunération : 28 000 € à 32 000 € brut/an Disponibili... »",
-   "size": 4916
   }
  ]
 }
