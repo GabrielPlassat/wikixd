@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:49:46Z",
+ "generatedAt": "2026-12-21T20:18:31Z",
  "days": 30,
  "items": [
   {
@@ -121,30 +121,6 @@
    "user": "Johana Casallas",
    "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de véhicules intermédiaires (vélis) sur le territoire du Pays de Redon pour tester différents cas d'usage et structurer un écosystème local durable. |Main_Picture= |description=<div><div>  == Contexte == Le projet se déroule dans le bassin de vie du Pays de Redon, qui s'étend sur 35 km autour de sa ville centre et regroupe notamment les pôles relais de Pipriac, Allaire, Guémené-Penfao, Plessé, L... »",
    "size": 9310
-  },
-  {
-   "title": "Projet expérimentation XD : Pays de La Châtre en Berry",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_exp%C3%A9rimentation_XD_%3A_Pays_de_La_Ch%C3%A2tre_en_Berry",
-   "date": "2026-11-21T15:13:10Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de véhicules intermédiaires (vélis) pour la mobilité domicile-travail des personnes précaires dans le territoire de Loches Sud Touraine. |Main_Picture= |description=<div><div>  == Contexte == Le projet d'expérimentation de véhicules intermédiaires est mené par la Communauté de Communes Loches Sud Touraine, une intercommunalité de 67 communes en milieu rural, avec une densité de 28 habitants/... »",
-   "size": 5890
-  },
-  {
-   "title": "Projet AMIGO",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_AMIGO",
-   "date": "2026-11-21T14:54:00Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de véhicules intermédiaires « vélis » dans le Tarn pour tester des cas d'usage ciblés et structurer un écosystème local durable. |Main_Picture= |description=<div><div>  == Contexte == Le projet amiGo est une initiative visant à déployer des véhicules intermédiaires, spécifiquement des voitures électriques sans permis, dans le cadre de l'eXtrême Défi Mobilité. Ce projet s'inscrit dans la con... »",
-   "size": 7288
-  },
-  {
-   "title": "Projet Solimob",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_Solimob",
-   "date": "2026-11-21T14:21:49Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Projet Solimob de déploiement de vélis pour l'insertion professionnelle dans le Hainaut-Cambrésis. |Main_Picture= |description=<div><div>  == Contexte == Le projet Solimob est porté par l’association Phare et se déroule dans le territoire du Hainaut-Cambrésis, avec deux antennes situées à Cambrai et Valenciennes. Ce territoire présente des indicateurs de pauvreté alarmants, et malgré une offre de transport... »",
-   "size": 6021
   }
  ]
 }
