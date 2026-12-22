@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:00:16Z",
+ "generatedAt": "2026-12-22T23:16:12Z",
  "days": 30,
  "items": [
   {
@@ -113,14 +113,6 @@
    "user": "Johana Casallas",
    "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de vélis par RATP Dev Lyon pour remplacer des véhicules de service thermiques par des vélis sur le territoire de la métropole de Lyon. |Main_Picture= |description=<div><div>  == Contexte == Le projet Expérimentation RATP Dév Lyon s'inscrit dans le cadre de la démarche nationale \"eXtrême Défi Mobilité\" de l'ADEME. Il vise à tester des cas d'usage ciblés de véhicules intermédiaires, appelés... »",
    "size": 4223
-  },
-  {
-   "title": "Projet La Sonnette",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_La_Sonnette",
-   "date": "2026-11-22T22:36:30Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de véhicules intermédiaires (vélis) sur le territoire du Pays de Redon pour tester différents cas d'usage et structurer un écosystème local durable. |Main_Picture= |description=<div><div>  == Contexte == Le projet se déroule dans le bassin de vie du Pays de Redon, qui s'étend sur 35 km autour de sa ville centre et regroupe notamment les pôles relais de Pipriac, Allaire, Guémené-Penfao, Plessé, L... »",
-   "size": 9310
   }
  ]
 }
