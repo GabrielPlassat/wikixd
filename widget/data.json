@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:25:54Z",
+ "generatedAt": "2026-12-23T11:37:16Z",
  "days": 30,
  "items": [
   {
@@ -97,22 +97,6 @@
    "user": "Johana Casallas",
    "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de véhicules intermédiaires (vélis) en Région Occitanie pour valider des cas d'usage professionnels. |Main_Picture= |description=<div><div>  == Contexte == Le projet Vél'Occ - Vélo Vallée s'inscrit dans le cadre de l'eXtrême Défi Mobilité (XD) lancé par l'ADEME en 2022. Ce projet vise à expérimenter des véhicules intermédiaires, appelés \"vélis\", en conditions réelles dans la région Oc... »",
    "size": 6026
-  },
-  {
-   "title": "Projet : Expérimentation vélis Alter Alsace Energie",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_Exp%C3%A9rimentation_v%C3%A9lis_Alter_Alsace_Energie",
-   "date": "2026-11-23T09:54:48Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de véhicules intermédiaires (vélis) dans le cadre du projet Alter Alsace Energie. |Main_Picture= |description=<div><div> {{Project {{!}}Lang=fr {{!}}shortDescription=Expérimentation de vélis en Alsace avec un focus sur l'autonomie et l'énergie. {{!}}Main_Picture= {{!}}description= == Contexte == Le projet Expérimentation vélis Alter Alsace Energie s'inscrit dans une démarche d'innovation en mat... »",
-   "size": 4312
-  },
-  {
-   "title": "Projet : Expérimentation RATP Dév Lyon",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_Exp%C3%A9rimentation_RATP_D%C3%A9v_Lyon",
-   "date": "2026-11-23T09:24:27Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de vélis par RATP Dev Lyon pour remplacer des véhicules de service thermiques par des vélis sur le territoire de la métropole de Lyon. |Main_Picture= |description=<div><div>  == Contexte == Le projet Expérimentation RATP Dév Lyon s'inscrit dans le cadre de la démarche nationale \"eXtrême Défi Mobilité\" de l'ADEME. Il vise à tester des cas d'usage ciblés de véhicules intermédiaires, appelés... »",
-   "size": 4223
   }
  ]
 }
