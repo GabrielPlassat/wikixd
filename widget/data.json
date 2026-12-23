@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:37:16Z",
+ "generatedAt": "2026-12-23T19:05:53Z",
  "days": 30,
  "items": [
   {
@@ -49,54 +49,6 @@
    "user": "Emeric VéloVoisins",
    "comment": "Page créée avec « {{Acteur |Lang=Français |shortDescription=Location de vélos entre particuliers, sans commission ni paiement en ligne. |description=VéloVoisins met en relation, partout en France, les particuliers dont le vélo dort au garage et ceux qui en cherchent un pour une journée, un week-end ou des vacances : vélo de ville, électrique, cargo, VTT, gravel, vélo enfant, remorque.  Le site ne prend aucune commission et n'encaisse rien : le propriétaire fixe son prix e... »",
    "size": 1206
-  },
-  {
-   "title": "Projet : VÉLIBRESSE",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_V%C3%89LIBRESSE",
-   "date": "2026-11-23T16:41:13Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de véhicules intermédiaires (vélis) sur le territoire de la Bresse Bourguignonne pour repenser les déplacements courts en milieu rural. |Main_Picture= |description=<div><div>  == Contexte == Le projet VÉLIBRESSE s'inscrit dans le cadre de l'eXtrême Défi Mobilité de l'ADEME et vise à expérimenter l'utilisation de véhicules intermédiaires, appelés \"vélis\", sur le territoire de la Bresse Bour... »",
-   "size": 6371
-  },
-  {
-   "title": "Projet : VELI EN VOSGES DU NORD",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_VELI_EN_VOSGES_DU_NORD",
-   "date": "2026-11-23T15:54:28Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de 5 véhicules intermédiaires (vélis) dans le Parc naturel régional des Vosges du Nord pour tester différents cas d'usage et structurer un écosystème local durable. |Main_Picture= |description=<div><div>  == Contexte == Le projet VELI en Vosges du Nord (VVN) s'inscrit dans le cadre de la démarche nationale \"eXtrême Défi Mobilité\" de l'ADEME. Il vise à tester des cas d'usage ciblés pour lever le... »",
-   "size": 9020
-  },
-  {
-   "title": "Projet : Pullcoo - Ville de Paris",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_Pullcoo_-_Ville_de_Paris",
-   "date": "2026-11-23T15:39:38Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de 6 véhicules intermédiaires (VELI) pour les services municipaux de Paris, incluant des Weez, une Bagnole et une Silence, pour tester leur adéquation aux besoins logistiques et techniques. |Main_Picture= |description=<div><div>  == Contexte == Le projet \"Structuration d’un écosystème durable de Véhicules Intermédiaires (VELI) à la Mairie de Paris\" s'inscrit dans le cadre de la démarche nationale... »",
-   "size": 4938
-  },
-  {
-   "title": "Projet : ALE08 – vélis en Champagne-Ardenne",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_ALE08_%E2%80%93_v%C3%A9lis_en_Champagne-Ardenne",
-   "date": "2026-11-23T15:19:09Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de véhicules intermédiaires (vélis) en Champagne-Ardenne pour tester différents cas d'usage et structurer un écosystème local durable. |Main_Picture= |description=<div><div>  == Contexte == Le projet « ALE08 – vélis en Champagne-Ardenne » se déroule principalement dans le département des Ardennes, qui compte 265 893 habitants et présente une densité de population de 51 habitants/km². Le terr... »",
-   "size": 7374
-  },
-  {
-   "title": "Projet : DécarmobReizh 2",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_D%C3%A9carmobReizh_2",
-   "date": "2026-11-23T14:45:05Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Déploiement de véhicules intermédiaires (vélis) en Bretagne pour tester des cas d'usage professionnels et structurer une filière locale de maintenance. |Main_Picture= |description=<div><div>  == Description == Le projet Décarmob’reizh #2 s'inscrit dans la continuité du programme Décarmob’reizh 1, porté sur le territoire breton au premier semestre 2026 par Dessime Moi Demain (Martin Flichy) et les Boîtes à... »",
-   "size": 7339
-  },
-  {
-   "title": "Projet : Vél Occ - Vélo Vallée",
-   "url": "https://wikixd.fabmob.io/index.php?title=Projet_%3A_V%C3%A9l_Occ_-_V%C3%A9lo_Vall%C3%A9e",
-   "date": "2026-11-23T14:12:39Z",
-   "user": "Johana Casallas",
-   "comment": "Page créée avec « {{Project |Lang=Français |shortDescription=Expérimentation de véhicules intermédiaires (vélis) en Région Occitanie pour valider des cas d'usage professionnels. |Main_Picture= |description=<div><div>  == Contexte == Le projet Vél'Occ - Vélo Vallée s'inscrit dans le cadre de l'eXtrême Défi Mobilité (XD) lancé par l'ADEME en 2022. Ce projet vise à expérimenter des véhicules intermédiaires, appelés \"vélis\", en conditions réelles dans la région Oc... »",
-   "size": 6026
   }
  ]
 }
