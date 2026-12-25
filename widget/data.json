@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:40:21Z",
+ "generatedAt": "2026-12-25T21:58:35Z",
  "days": 30,
  "items": [
   {
@@ -33,14 +33,6 @@
    "user": "Arturo Gaury",
    "comment": "Page créée avec « {{Acteur |Lang=Français |Main_Picture=Image_partage_Acero.png |shortDescription=Designer industriel et mobilité : du prototype à la série, sans surcoûts. |description=Acero Design accompagne les startups et PME qui développent un véhicule léger ou un produit. Deux erreurs coûtent cher : un véhicule qui ne convainc pas ses futurs clients, et un véhicule qui coûte trop cher à fabriquer.  J'interviens du terrain jusqu'à la série : usages, concept, cou... »",
    "size": 2374
-  },
-  {
-   "title": "Syklo",
-   "url": "https://wikixd.fabmob.io/index.php?title=Syklo",
-   "date": "2026-11-25T17:42:43Z",
-   "user": "Yanni Roua",
-   "comment": "Création de la fiche acteur Syklo (kits d'électrification, marque BRAME)",
-   "size": 1075
   }
  ]
 }
