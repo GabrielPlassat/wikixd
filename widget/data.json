@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:09:13Z",
+ "generatedAt": "2026-12-25T16:40:21Z",
  "days": 30,
  "items": [
   {
@@ -41,14 +41,6 @@
    "user": "Yanni Roua",
    "comment": "Création de la fiche acteur Syklo (kits d'électrification, marque BRAME)",
    "size": 1075
-  },
-  {
-   "title": "VéloVoisins",
-   "url": "https://wikixd.fabmob.io/index.php?title=V%C3%A9loVoisins",
-   "date": "2026-11-25T10:09:52Z",
-   "user": "Emeric VéloVoisins",
-   "comment": "Page créée avec « {{Acteur |Lang=Français |shortDescription=Location de vélos entre particuliers, sans commission ni paiement en ligne. |description=VéloVoisins met en relation, partout en France, les particuliers dont le vélo dort au garage et ceux qui en cherchent un pour une journée, un week-end ou des vacances : vélo de ville, électrique, cargo, VTT, gravel, vélo enfant, remorque.  Le site ne prend aucune commission et n'encaisse rien : le propriétaire fixe son prix e... »",
-   "size": 1206
   }
  ]
 }
